@@ -1,0 +1,88 @@
+@import "tailwindcss";
+body{
+  /* background-color:#e4dfe9  ; */
+  background-color:#ffffff ;
+}
+@theme {
+
+  --color-bg-ivory: #FDF8EB;           /* The soft paper background color */
+  --color-accent-gold: #C5A059;        /* To match the jewelry and line art */
+  
+  /* --- Typography (Text) --- */
+  --color-text-primary: #3D261B;       /* Dark Espresso - Best for Headlines */
+  --color-text-secondary: #2A5A65;     /* Muted Teal - Great for sub-headers */
+  --color-text-muted: #6B5E4C;         /* Soft brown for descriptions */
+
+  /* --- Interactive Elements (Buttons) --- */
+  --color-btn-bg: #A52A2A;             /* Crimson Red - The "Catchy" action color */
+  --color-btn-hover: #8B0000;          /* Darker red for hover states */
+  --color-btn-text: #FFFFFF;           /* Pure white for button contrast */
+
+  /* --- Borders & Decorative --- */
+  --color-border-subtle: #E2D7C3;
+
+
+
+
+
+  /* Colors */
+  --color-primary: #B79AD6;
+  /* --color-primary: #aa82d5; */
+  /* --color-primary-dark: #9C7AC8; */
+  --color-primary-dark: #754bac;
+  --color-primary-light: #E9DFF5;
+  --color-background: #F6F0FB;
+
+ --color-logo-start: #A52A2A;
+  --color-logo-mid: #C5A059;
+  --color-logo-end: #8B0000;
+
+  --color-grad-start: #c01b51;
+   --color-grad-mid: #e56094;
+   --color-grad-end: #da1f3d;
+
+  --color-text-dark: #4B4B4B;
+  --color-text-soft: #777777;
+
+  --color-beige: #EEDCCB;
+  --color-gold: #D8B46A;
+
+  /* Fonts */
+  --font-poppins: "Poppins", sans-serif;
+  --font-fancy: "Great Vibes", cursive;
+
+  --color-hero-gradient: linear-gradient(135deg,#F6F0FB,#E9DFF5);
+}
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  animation: marquee 20s linear infinite;
+}
+/* 
+@keyframes colorFlicker {
+  0%, 100% { color: #ff3c38; }      
+  25% { color: #67f700; }           
+  50% { color: #00f5e4; }           
+  75% { color: #0d00ff; }         
+}
+
+.flicker-text {
+  animation: colorFlicker 1.5s infinite;
+} */
+
+/* Hide Scrollbar */
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-hide {
+  scrollbar-width: none;
+}

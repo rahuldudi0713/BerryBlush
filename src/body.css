@@ -1,0 +1,19 @@
+body{
+    margin-top=100px;
+
+}
+body::before{
+    content: 'Extra Small-ES';
+    color: red;
+    font-size: 30px;
+    position: fixed;
+    top:30px;
+    left: 30px;
+    font-weight: bold;
+
+}
+@media (min-width: 576px) {
+    body::before{
+        content: 'Small-S';
+    }    
+}        
